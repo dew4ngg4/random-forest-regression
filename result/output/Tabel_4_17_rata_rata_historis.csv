@@ -1,0 +1,4 @@
+﻿Metode,MAE (cup),RMSE (cup),MAPE (%)
+Rata-rata historis,"14,99","18,54","40,17"
+Random Forest Regression,"15,94","20,91","44,46"
+Seasonal naive (periode 7),"23,75","28,18","55,80"

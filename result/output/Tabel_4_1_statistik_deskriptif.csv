@@ -1,0 +1,11 @@
+﻿Statistik,Seluruh periode,Agustus,September,Oktober,November
+Banyak tanggal kalender,106,21,30,31,24
+Banyak hari operasional,105,21,30,31,23
+Total penjualan (cup),5.1,818,1.454,1.797,1.031
+Rata-rata (cup),48.57,38.95,48.47,57.97,44.83
+Median (cup),50,40,"51,5",61,41
+Standar deviasi (cup),17.95,19.54,9.8,18.9,18.29
+Minimum (cup),6,6,29,19,19
+Kuartil pertama (cup),37,33,"39,5","50,5",32
+Kuartil ketiga (cup),60,45,54,"69,5","52,5"
+Maksimum (cup),95,95,65,95,90

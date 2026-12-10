@@ -1,0 +1,4 @@
+﻿Bagian data,Proporsi,Rentang tanggal,Banyak baris
+Data latih,80%,18 Agustus–3 November 2026,78 (seluruhnya bertarget valid)
+Data uji,20%,4–24 November 2026,21 (20 bertarget valid)
+Keseluruhan,100%,18 Agustus–24 November 2026,99 (98 bertarget valid)

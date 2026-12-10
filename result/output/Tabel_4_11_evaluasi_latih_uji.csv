@@ -1,0 +1,3 @@
+﻿Bagian data,Skema prediksi,n,MAE (cup),RMSE (cup),MAPE (%)
+Data latih,Satu hari,78,"6,06","8,66","14,49"
+Data uji,Rekursif,20,"15,94","20,91","44,46"

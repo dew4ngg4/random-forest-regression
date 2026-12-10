@@ -1,0 +1,6 @@
+﻿Parameter,Nilai yang diuji
+n_estimators,100; 200
+max_depth,3; 5; tanpa batas
+min_samples_split,2; 5
+min_samples_leaf,1; 2
+max_features,"akar jumlah fitur (sqrt); 1,0"

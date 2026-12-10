@@ -1,0 +1,6 @@
+﻿Parameter,Nilai terbaik,Keterangan
+n_estimators,200,Banyak pohon keputusan dalam model
+max_depth,5,Kedalaman maksimum setiap pohon
+min_samples_split,2,Banyak sampel minimum pada simpul agar dapat dipisahkan
+min_samples_leaf,2,Banyak sampel minimum pada setiap daun
+max_features,"1,0",Proporsi fitur yang dipertimbangkan pada setiap pemisahan

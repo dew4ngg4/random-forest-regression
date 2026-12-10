@@ -1,0 +1,7 @@
+﻿Jendela,Metode,MAE (cup),RMSE (cup),MAPE (%),Tanggal RF lebih dekat
+4–10 November,Random Forest,"15,48","22,35","21,30",7 dari 7
+4–10 November,Seasonal naive,"29,14","33,26","46,87",–
+11–17 November,Random Forest,"6,96","9,49","16,83",6 dari 7
+11–17 November,Seasonal naive,"24,00","29,28","56,66",–
+18–24 November,Random Forest,"26,97","27,74","103,73",1 dari 6
+18–24 November,Seasonal naive,"17,17","18,90","65,22",–

@@ -1,0 +1,2 @@
+﻿Tanggal,Kondisi yang ditemukan,Penanganan,Status data
+19 November 2026,"Usaha tidak beroperasi karena keperluan pribadi pemilik, yang ditunjukkan oleh catatan penjualan sebesar 0 cup",Ditetapkan sebagai hari tidak beroperasi dan tidak menjadi target sehingga diisi nilai imputasi 71 cup (dari 12 November 2026) untuk fitur historis,Bukan penjualan aktual sehingga dikecualikan dari target dan imputasi hanya untuk fitur historis

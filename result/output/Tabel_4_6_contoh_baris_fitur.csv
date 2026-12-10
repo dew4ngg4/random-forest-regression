@@ -1,0 +1,6 @@
+﻿Tanggal,Y(t),Y(t - 1),Y(t - 2),Y(t - 3),Y(t - 7),Hari
+18 Agustus 2026,38,40,20,16,15,Selasa
+19 Agustus 2026,95,38,40,20,6,Rabu
+20 Agustus 2026,37,95,38,40,11,Kamis
+19 November 2026,tidak valid,31,39,30,71,Kamis
+20 November 2026,33,71 (imp.),31,39,53,Jumat

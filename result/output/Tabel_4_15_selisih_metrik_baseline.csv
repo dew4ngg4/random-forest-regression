@@ -1,0 +1,4 @@
+﻿Metrik,Random Forest Regression,Seasonal naive,Selisih,Selisih relatif
+MAE (cup),"15,94","23,75","7,81 cup","32,9% lebih rendah"
+RMSE (cup),"20,91","28,18","7,27 cup","25,8% lebih rendah"
+MAPE (%),"44,46","55,80","11,34 poin persentase",–

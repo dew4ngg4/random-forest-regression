@@ -1,0 +1,3 @@
+﻿Model,MAE (cup),RMSE (cup),MAPE (%),n,n MAPE
+Random Forest Regression,"15,94","20,91","44,46",20,20
+Seasonal naive (periode 7),"23,75","28,18","55,80",20,20
